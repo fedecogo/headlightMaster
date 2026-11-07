@@ -11,7 +11,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -59,21 +59,15 @@
       </div>
 
       <div class="hero-visual" id="headlightVisual">
-        <svg viewBox="0 0 400 300" class="headlight-lens" aria-hidden="true">
-          <defs>
-            <linearGradient id="lensGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#fff7e0"/>
-              <stop offset="60%" stop-color="#ffd27a"/>
-              <stop offset="100%" stop-color="#f0a500"/>
-            </linearGradient>
-          </defs>
-          <path d="M40 150 C 40 70, 120 30, 220 40 C 320 50, 370 100, 370 150 C 370 200, 320 250, 220 260 C 120 270, 40 230, 40 150 Z" fill="url(#lensGrad)"/>
-          <ellipse cx="190" cy="150" rx="95" ry="85" fill="#fffdf6" opacity="0.9"/>
-          <circle cx="190" cy="150" r="55" fill="#ffffff"/>
-          <circle cx="190" cy="150" r="30" fill="#e7eef5"/>
-          <rect x="60" y="60" width="300" height="220" fill="#ffffff" opacity="0" class="lens-shine"/>
-        </svg>
-        <div class="shine-sweep"></div>
+        <div class="headlight-photo">
+          <img
+            src="images/headlight.jpg"
+            alt="Close-up of a glossy, crystal-clear restored car headlight"
+            class="headlight-lens"
+            width="1200" height="800"
+          />
+          <div class="shine-sweep"></div>
+        </div>
         <p class="visual-caption"><span class="before-label">Before</span> → <span class="after-label">After</span> — keep scrolling</p>
       </div>
     </div>

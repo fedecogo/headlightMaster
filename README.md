@@ -19,6 +19,7 @@ images/            put your real photos here
 - **Prices** — `#pricing` section in `index.html`, currently placeholders in AUD.
 - **Service area** — the "📍 Servicing Greater Area" line in `#contact`.
 - **Gallery photos** — replace the 4 placeholder `<div class="gallery-item">` blocks in `#gallery` with real `<img src="images/your-photo.jpg" alt="...">` tags.
+- **Hero photo** — `images/headlight.jpg` is a free stock photo (Pexels license, free for commercial use, no attribution required — photo by Vija Rindo Pratama). Swap it for a real before/after shot of your own work as soon as you have one; real photos convert far better than stock for a local service business.
 - **Colors** — `:root` block at the top of `css/style.css` (`--bg`, `--accent`, etc).
 - **Business name** — `<title>`, `.logo`, and footer in `index.html`.
 
