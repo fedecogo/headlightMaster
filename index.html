@@ -48,9 +48,9 @@
         </p>
         <div class="hero-actions">
           <!-- EDIT ME: put your real phone number -->
-          <a href="tel:+61000000000" class="btn btn-primary">Call Now</a>
+          <a href="tel:+61431124768" class="btn btn-primary">Call Now</a>
           <!-- EDIT ME: put your real WhatsApp number (international format, no + or spaces) -->
-          <a href="https://wa.me/61000000000" class="btn btn-ghost" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://wa.me/61431124768" class="btn btn-ghost" target="_blank" rel="noopener">WhatsApp</a>
         </div>
         <div class="hero-trust">
           <div class="stars">★★★★★</div>
@@ -60,10 +60,17 @@
 
       <div class="hero-visual" id="headlightVisual">
         <div class="headlight-photo">
+          <!-- After photo underneath, before photo on top: scrolling wipes the before away (js/script.js sets --p). -->
           <img
             src="images/headlight.jpg"
             alt="Close-up of a glossy, crystal-clear restored car headlight"
             class="headlight-lens"
+            width="1200" height="800"
+          />
+          <img
+            src="images/headlight-before.jpg"
+            alt="The same headlight before restoration, yellow and cloudy"
+            class="headlight-lens headlight-before"
             width="1200" height="800"
           />
           <div class="shine-sweep"></div>
@@ -83,12 +90,12 @@
         <div class="card reveal">
           <div class="card-icon">🔧</div>
           <h3>Headlight Restoration</h3>
-          <p>Wet-sanding and multi-stage polishing to remove yellowing, oxidation and fine scratches.</p>
+          <p>Wet sanding from 600 to 2000 grit, then polishing to remove yellowing, oxidation and fine scratches.</p>
         </div>
         <div class="card reveal">
           <div class="card-icon">🛡️</div>
-          <h3>UV Protective Coating</h3>
-          <p>A ceramic-grade sealant applied after polishing so the clarity actually lasts — not just a quick buff.</p>
+          <h3>Liquid Polymer + UV Shield</h3>
+          <p>A liquid polymer coating with built-in UV protection, backed by a 4-year warranty — not just a quick buff.</p>
         </div>
         <div class="card reveal">
           <div class="card-icon">🚗</div>
@@ -122,8 +129,73 @@
         <div class="step reveal">
           <span class="step-num">03</span>
           <h3>Drive off clear</h3>
-          <p>45–90 minutes later your headlights are restored, sealed and ready to go.</p>
+          <p>About an hour later your headlights are restored, sealed and covered by a 4-year warranty.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <!-- Real customer reviews, published with their permission. Add new ones as more come in. -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <h2 class="reveal">What customers say</h2>
+      <p class="section-sub reveal">Real feedback from real customers.</p>
+
+      <div class="review-grid">
+        <figure class="review reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“Headlights look brand new, like they've just come off the factory line. Stoked with the result. I'd recommend it to anyone, for the looks and for safety.”</blockquote>
+          <figcaption>Federico Deboli <span class="review-car">Honda Accord</span></figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“Knew he did good work, but I wasn't expecting a result like this. Seriously impressive.”</blockquote>
+          <figcaption>Richard Smith <span class="review-car">Subaru Forester</span></figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“Brought the headlights on my BMW back to brand new. Really impressed.”</blockquote>
+          <figcaption>Lucas F. <span class="review-car">BMW X2</span></figcaption>
+        </figure>
+      </div>
+
+      <!-- Sends the review to you by email (mailto). You read it and add it above by hand. -->
+      <div class="review-form-wrap reveal">
+        <h3>Had your headlights done? Leave a review</h3>
+        <p>Reviews are checked before they go up on the site.</p>
+        <form class="contact-form review-form" id="reviewForm">
+          <div class="form-row">
+            <label>
+              Your name
+              <input type="text" name="name" placeholder="e.g. Jake M." required />
+            </label>
+            <label>
+              <span>Suburb &amp; car <small>(optional)</small></span>
+              <input type="text" name="details" placeholder="e.g. Hobart, 2015 Mazda 3" />
+            </label>
+          </div>
+          <label>
+            Rating
+            <select name="rating" required>
+              <option value="5">★★★★★ 5 — Excellent</option>
+              <option value="4">★★★★☆ 4 — Good</option>
+              <option value="3">★★★☆☆ 3 — OK</option>
+              <option value="2">★★☆☆☆ 2 — Poor</option>
+              <option value="1">★☆☆☆☆ 1 — Bad</option>
+            </select>
+          </label>
+          <label>
+            Your review
+            <textarea name="review" rows="4" required placeholder="How did your headlights turn out?"></textarea>
+          </label>
+          <label class="check">
+            <input type="checkbox" name="consent" required />
+            I'm happy for my name and review to be published on this site.
+          </label>
+          <button type="submit" class="btn btn-primary">Send review</button>
+          <p class="form-note" id="reviewNote"></p>
+        </form>
       </div>
     </div>
   </section>
@@ -132,42 +204,39 @@
   <!-- EDIT ME: these are placeholder prices in AUD, change freely -->
   <section class="pricing" id="pricing">
     <div class="container">
-      <h2 class="reveal">Pricing</h2>
-      <p class="section-sub reveal">Flat rates, no hidden fees. Final price confirmed before I start.</p>
+      <div class="pricing-head">
+        <h2 class="reveal">Pricing</h2>
+        <p class="section-sub reveal">One complete service, one flat price. No hidden fees.</p>
+      </div>
 
       <div class="pricing-grid">
-        <div class="price-card reveal">
-          <h3>Single Headlight</h3>
-          <p class="price">$59</p>
-          <ul>
-            <li>Full polish &amp; restore</li>
-            <li>UV protective coating</li>
-            <li>~30 minutes</li>
-          </ul>
-          <a href="#contact" class="btn btn-ghost">Book this</a>
-        </div>
+        <div class="price-card price-card-featured reveal" id="offerCard">
+          <span class="badge" id="offerBadge">New in town · Launch offer</span>
+          <h3>Full Headlight Restoration</h3>
+          <div class="price-row">
+            <p class="price" id="offerPrice">$99</p>
+            <span class="price-old" id="offerOldPrice">$150</span>
+          </div>
+          <p class="price-note" id="offerNote">Launch price — valid until 30 December.</p>
 
-        <div class="price-card price-card-featured reveal">
-          <span class="badge">Most popular</span>
-          <h3>Pair of Headlights</h3>
-          <p class="price">$99</p>
-          <ul>
-            <li>Full polish &amp; restore — both sides</li>
-            <li>UV protective coating</li>
-            <li>~60 minutes</li>
-          </ul>
-          <a href="#contact" class="btn btn-primary">Book this</a>
-        </div>
+          <div class="countdown" id="countdown">
+            <p class="countdown-label">Offer ends in</p>
+            <div class="countdown-units">
+              <div><strong data-unit="d">--</strong><span>Days</span></div>
+              <div><strong data-unit="h">--</strong><span>Hours</span></div>
+              <div><strong data-unit="m">--</strong><span>Min</span></div>
+              <div><strong data-unit="s">--</strong><span>Sec</span></div>
+            </div>
+          </div>
 
-        <div class="price-card reveal">
-          <h3>Full Detail Package</h3>
-          <p class="price">$179</p>
           <ul>
-            <li>Headlights + tail lights</li>
-            <li>Premium ceramic coating</li>
-            <li>~90 minutes</li>
+            <li>Wet sanding from 600 up to 2000 grit</li>
+            <li>Machine polish to crystal clarity</li>
+            <li>Liquid polymer coating with built-in UV protection</li>
+            <li>4-year warranty</li>
+            <li>Done at your place, no workshop</li>
           </ul>
-          <a href="#contact" class="btn btn-ghost">Book this</a>
+          <a href="#contact" class="btn btn-primary">Book at $99</a>
         </div>
       </div>
     </div>
@@ -177,14 +246,30 @@
   <section class="gallery" id="gallery">
     <div class="container">
       <h2 class="reveal">Real results</h2>
-      <p class="section-sub reveal">Swap these placeholders for your own before/after photos.</p>
+      <p class="section-sub reveal">Real jobs, photographed before and after.</p>
 
-      <div class="gallery-grid">
-        <!-- EDIT ME: replace each div below with <img src="images/your-photo.jpg" alt="..."> -->
-        <div class="gallery-item reveal"><span>Before / After 1</span></div>
-        <div class="gallery-item reveal"><span>Before / After 2</span></div>
-        <div class="gallery-item reveal"><span>Before / After 3</span></div>
-        <div class="gallery-item reveal"><span>Before / After 4</span></div>
+      <!-- To add a job: copy one <div class="ba"> block and change the image names. -->
+      <div class="ba-list">
+        <div class="ba reveal">
+          <figure>
+            <img src="images/before1.jpg" alt="Cloudy, oxidised headlight before restoration" loading="lazy" />
+            <figcaption class="ba-tag">Before</figcaption>
+          </figure>
+          <figure>
+            <img src="images/after1.jpg" alt="Same headlight after restoration, clear and glossy" loading="lazy" />
+            <figcaption class="ba-tag ba-tag-after">After</figcaption>
+          </figure>
+        </div>
+        <div class="ba reveal">
+          <figure>
+            <img src="images/before2.jpg" alt="Yellowed, foggy headlight on a silver sedan before restoration" loading="lazy" />
+            <figcaption class="ba-tag">Before</figcaption>
+          </figure>
+          <figure>
+            <img src="images/after2.jpg" alt="Same silver sedan headlight after restoration, crystal clear" loading="lazy" />
+            <figcaption class="ba-tag ba-tag-after">After</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
@@ -198,9 +283,9 @@
 
         <ul class="contact-list">
           <!-- EDIT ME: your real contact details -->
-          <li>📞 <a href="tel:+61000000000">+61 000 000 000</a></li>
-          <li>💬 <a href="https://wa.me/61000000000" target="_blank" rel="noopener">WhatsApp chat</a></li>
-          <li>✉️ <a href="mailto:hello@headlightmaster.com.au">hello@headlightmaster.com.au</a></li>
+          <li>📞 <a href="tel:+61431124768">0431 124 768</a></li>
+          <li>💬 <a href="https://wa.me/61431124768" target="_blank" rel="noopener">WhatsApp chat</a></li>
+          <li>✉️ <a href="mailto:headlightmaster02@gmail.com">headlightmaster02@gmail.com</a></li>
           <li>📍 Servicing Greater Area — ask if your suburb is covered</li>
         </ul>
       </div>
