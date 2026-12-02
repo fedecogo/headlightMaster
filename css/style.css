@@ -535,6 +535,8 @@ section { padding: 72px 0; }
   border-radius: var(--radius);
   padding: 6px;
 }
+/* a job with only the after photo */
+.ba-single { grid-template-columns: 1fr; }
 .ba figure {
   position: relative;
   margin: 0;
@@ -703,6 +705,12 @@ section { padding: 72px 0; }
   .form-row { grid-template-columns: 1fr 1fr; }
   .gallery-grid { grid-template-columns: repeat(4, 1fr); }
   .ba-list { grid-template-columns: 1fr 1fr; }
+  /* odd number of jobs: centre the last one instead of leaving a gap */
+  .ba:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc(50% - 10px);
+    justify-self: center;
+  }
 
   .contact-inner { flex-direction: row; align-items: flex-start; gap: 60px; }
   .contact-text, .contact-form { flex: 1; }
